@@ -1,0 +1,44 @@
+# macOS
+__MACOSX/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+npm-debug.log
+
+# Editor
+.vscode/
+.idea/
+
+# Design reference / screenshot PNGs (not part of the site)
+avatar_index.png
+calibrated_index.png
+clean_about.png
+clean_edu_about.png
+clean_work.png
+final_about.png
+final_blue_about.png
+final_blue_index.png
+final_index.png
+final_work.png
+human_about.png
+human_index.png
+larger_sidebar_text.png
+merged_index.png
+merged_work.png
+mobile_about.png
+mobile_index.png
+no_metric_index.png
+rect_avatar_index.png
+refined_hero.png
+screenshot_about.png
+screenshot_index.png
+screenshot_work.png
+uncongested_index.png

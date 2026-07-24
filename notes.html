@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes & Technical Writing — Ayush Kumar Khemani</title>
+  <meta name="description" content="Technical writing on LiDAR extrinsic calibration, sensor fusion solvers, and multi-service NLP API orchestration by Ayush Kumar Khemani.">
+  
+  <meta property="og:title" content="Notes & Technical Writing — Ayush Kumar Khemani">
+  <meta property="og:description" content="Technical writing on LiDAR extrinsic calibration and multi-service NLP API orchestration.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ayush-khemani.github.io/notes.html">
+  <link rel="canonical" href="https://ayush-khemani.github.io/notes.html">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="site-container">
+    
+    <!-- STICKY SIDEBAR -->
+    <aside class="sidebar" aria-label="Main Sidebar">
+      <div>
+        <h1 class="brand-title"><a href="index.html">Ayush K. Khemani</a></h1>
+        <p class="brand-sub">Perception &amp; Systems Engineer</p>
+      </div>
+
+      <nav class="nav-list" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="work.html" class="nav-item">Work</a>
+        <a href="about.html" class="nav-item">About</a>
+        <a href="notes.html" class="nav-item active">Notes</a>
+      </nav>
+
+      <div class="sidebar-meta">
+        <div class="meta-group">
+          <span class="meta-mono">Base</span>
+          <span style="font-size: 0.85rem;">Budapest (ELTE) &amp;<br>Lisbon (InspectOS)</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">Availability</span>
+          <span style="font-size: 0.85rem; color: var(--text-primary);">Engineering &amp; Research Roles</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">Connect</span>
+          <div style="display: flex; gap: 0.75rem; margin-top: 0.1rem;">
+            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size: 0.85rem;">GitHub</a>
+            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size: 0.85rem;">LinkedIn</a>
+            <a href="mailto:khemaniayush96@gmail.com" class="text-link" style="font-size: 0.85rem;">Email</a>
+          </div>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle-link">dark mode</button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-column">
+      
+      <section class="fade-rise">
+        <h1 class="hero-h1">Technical Notes</h1>
+        <p class="hero-lead">
+          Engineering observations on autonomous sensor calibration, geometric perspective solvers, and API orchestration systems.
+        </p>
+      </section>
+
+      <!-- POST 01 -->
+      <article class="fade-rise" aria-labelledby="post-01-title">
+        <div class="section-mono-header">
+          <h2 id="post-01-title">[ NOTE 01 / COMPUTER VISION ]</h2>
+          <span style="font-family: var(--font-mono); font-size: 12px;">JAN 15, 2026 &bull; 6 MIN READ</span>
+        </div>
+
+        <div class="post-item">
+          <h3 class="post-h2">Extrinsic LiDAR-Camera Calibration: Solving Geometric Target Mismatches</h3>
+          <p class="post-body-text" style="margin-top: 0.5rem;">
+            Extrinsic calibration between a 3D LiDAR point cloud and a 2D RGB camera matrix establishes a Euclidean rigid body transformation [R|t]. Without accurate calibration, 3D laser points project onto 2D image coordinates with significant spatial drift—often exceeding 10 meters at a 50-meter range.
+          </p>
+
+          <div style="background-color: var(--bg-surface); padding: 1.25rem; border: 1px solid var(--border); border-radius: 3px; font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.5; color: var(--text-primary); margin: 1rem 0;">
+            P_cam = K * [ R | t ] * P_lidar<br><br>
+            where:<br>
+            K = Intrinsic camera pinhole matrix (fx, fy, cx, cy)<br>
+            R = 3x3 Rotation matrix (Roll, Pitch, Yaw)<br>
+            t = 3x1 Translation vector (Tx, Ty, Tz)
+          </div>
+
+          <p class="post-body-text">
+            In our research at ELTE University, we found that naive manual measurement of <em>t</em> resulted in intrinsic depth misalignments. By introducing an automated chessboard and circular target detector in Python using OpenCV, we extracted target centroids in 2D image space and solved for [R|t] via non-linear Levenberg-Marquardt optimization. This reduced RMS projection error from &gt;10m down to sub-meter (&lt;0.18m) accuracy.
+          </p>
+        </div>
+      </article>
+
+      <!-- POST 02 -->
+      <article class="fade-rise" aria-labelledby="post-02-title">
+        <div class="section-mono-header">
+          <h2 id="post-02-title">[ NOTE 02 / AI ARCHITECTURE ]</h2>
+          <span style="font-family: var(--font-mono); font-size: 12px;">NOV 20, 2025 &bull; 8 MIN READ</span>
+        </div>
+
+        <div class="post-item">
+          <h3 class="post-h2">Multi-Service API Orchestration for Real-Time Sentiment Evaluation</h3>
+          <p class="post-body-text" style="margin-top: 0.5rem;">
+            Relying on a single LLM or NLP provider for sentiment classification presents reliability and bias risks. To address this, I built a multi-provider pipeline combining OpenAI (GPT), Hugging Face (FinBERT), and IBM Watson APIs.
+          </p>
+
+          <p class="post-body-text">
+            The core challenge was latency variance. While OpenAI APIs responded in 300–800ms, Hugging Face cold-start inference exceeded 2.5 seconds. By implementing asynchronous task execution, stream caching, and a weighted consensus algorithm (60% Hugging Face, 40% IBM Watson fallback), we processed 124k+ tokens smoothly while maintaining sub-second response times on Streamlit dashboards.
+          </p>
+        </div>
+      </article>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <span>&copy; <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
+        <a href="index.html" class="text-link">HOME &rarr;</a>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
