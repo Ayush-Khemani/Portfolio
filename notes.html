@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Notes & Technical Writing — Ayush Kumar Khemani</title>
   <meta name="description" content="Technical writing on LiDAR extrinsic calibration, sensor fusion solvers, and multi-service NLP API orchestration by Ayush Kumar Khemani.">
-  
+
   <meta property="og:title" content="Notes & Technical Writing — Ayush Kumar Khemani">
   <meta property="og:description" content="Technical writing on LiDAR extrinsic calibration and multi-service NLP API orchestration.">
   <meta property="og:type" content="website">
@@ -13,53 +13,38 @@
   <link rel="canonical" href="https://ayush-khemani.github.io/notes.html">
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=studio-1">
+<script>
+    let portfolioTheme = 'dark';
+    try {
+      const preference = localStorage.getItem('portfolio-theme-v2');
+      if (preference === 'light' || preference === 'dark') portfolioTheme = preference;
+    } catch {}
+    document.documentElement.dataset.theme = portfolioTheme;
+  </script>
 </head>
-<body>
+<body class="page-notes">
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <div class="site-container">
-    
-    <!-- STICKY SIDEBAR -->
-    <aside class="sidebar" aria-label="Main Sidebar">
-      <div>
-        <h1 class="brand-title"><a href="index.html">Ayush K. Khemani</a></h1>
-        <p class="brand-sub">Perception &amp; Systems Engineer</p>
-      </div>
 
+    <header class="masthead">
+    <div class="brand-title"><a href="index.html">Ayush K. Khemani</a></div>
+    <div class="header-controls">
       <nav class="nav-list" aria-label="Primary Navigation">
         <a href="index.html" class="nav-item">Home</a>
         <a href="work.html" class="nav-item">Work</a>
         <a href="about.html" class="nav-item">About</a>
         <a href="notes.html" class="nav-item active">Notes</a>
+      <a href="index.html#contact-route" class="section-link">Contact</a>
       </nav>
-
-      <div class="sidebar-meta">
-        <div class="meta-group">
-          <span class="meta-mono">Base</span>
-          <span style="font-size: 0.85rem;">Budapest (ELTE) &amp;<br>Lisbon (InspectOS)</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">Availability</span>
-          <span style="font-size: 0.85rem; color: var(--text-primary);">Engineering &amp; Research Roles</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">Connect</span>
-          <div style="display: flex; gap: 0.75rem; margin-top: 0.1rem;">
-            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size: 0.85rem;">GitHub</a>
-            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size: 0.85rem;">LinkedIn</a>
-            <a href="mailto:khemaniayush96@gmail.com" class="text-link" style="font-size: 0.85rem;">Email</a>
-          </div>
-        </div>
-
-        <button type="button" id="theme-toggle" class="theme-toggle-link">dark mode</button>
-      </div>
-    </aside>
+      <button type="button" id="theme-toggle" class="theme-toggle-link" hidden>light mode</button>
+    </div>
+  </header>
 
     <!-- MAIN CONTENT -->
-    <main class="main-column">
-      
+    <main id="main" class="main-column" tabindex="-1">
+
       <section class="fade-rise">
         <h1 class="hero-h1">Technical Notes</h1>
         <p class="hero-lead">
@@ -114,6 +99,31 @@
       </article>
 
       <!-- FOOTER -->
+      <aside class="profile-foot" aria-label="Portfolio information">
+      <p class="brand-sub">Perception &amp; Systems Engineer</p>
+      <div class="sidebar-meta">
+        <div class="meta-group">
+          <span class="meta-mono">Base</span>
+          <span style="font-size: 0.85rem;">Budapest (ELTE) &amp;<br>Lisbon (InspectOS)</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">Availability</span>
+          <span style="font-size: 0.85rem; color: var(--text-primary);">Engineering &amp; Research Roles</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">Connect</span>
+          <div style="display: flex; gap: 0.75rem; margin-top: 0.1rem;">
+            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size: 0.85rem;">GitHub</a>
+            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="text-link" style="font-size: 0.85rem;">LinkedIn</a>
+            <a href="mailto:khemaniayush96@gmail.com" class="text-link" style="font-size: 0.85rem;">Email</a>
+          </div>
+        </div>
+
+
+      </div>
+      </aside>
       <footer class="site-footer">
         <span>&copy; <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
         <a href="index.html" class="text-link">HOME &rarr;</a>
@@ -123,6 +133,6 @@
 
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=studio-1"></script>
 </body>
 </html>

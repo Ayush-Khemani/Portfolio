@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About — Ayush Kumar Khemani</title>
   <meta name="description" content="Background, education, certifications, and technical capabilities of Ayush Kumar Khemani.">
-  
+
   <meta property="og:title" content="About — Ayush Kumar Khemani">
   <meta property="og:description" content="Full-Stack & AI Engineer at InspectOS and Co-founder, ELTE Data Science Club.">
   <meta property="og:type" content="website">
@@ -15,69 +15,44 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <!-- INLINE ANTI-FLICKER THEME INITIALIZER -->
-  <script>
-    (function() {
-      try {
-        var savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        } else {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-      } catch (e) {}
-    })();
+<script>
+    let portfolioTheme = 'dark';
+    try {
+      const preference = localStorage.getItem('portfolio-theme-v2');
+      if (preference === 'light' || preference === 'dark') portfolioTheme = preference;
+    } catch {}
+    document.documentElement.dataset.theme = portfolioTheme;
   </script>
 
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=studio-1">
 </head>
-<body>
+<body class="page-about">
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <div class="site-container">
-    
-    <!-- STICKY SIDEBAR -->
-    <aside class="sidebar" aria-label="Sidebar Navigation">
-      <div class="brand-block">
-        <img src="assets/ayush_avatar_fixed.png" alt="Ayush Kumar Khemani" class="sidebar-avatar" width="140" height="140">
-        <h1 class="brand-title"><a href="index.html">Ayush K. Khemani</a></h1>
-        <p class="brand-sub">Full-Stack &amp; AI Engineer &bull; Co-founder, ELTE Data Science Club</p>
-      </div>
 
+    <header class="masthead">
+    <div class="brand-title"><a href="index.html">Ayush K. Khemani</a></div>
+    <div class="header-controls">
       <nav class="nav-list" aria-label="Main Navigation">
         <a href="index.html" class="nav-item">home</a>
         <a href="about.html" class="nav-item active">about</a>
+      <a href="index.html#experience-route" class="section-link">Work</a>
+        <a href="notes.html" class="nav-item">Notes</a>
+      <a href="index.html#contact-route" class="section-link">Contact</a>
       </nav>
-
-      <div class="sidebar-meta">
-        <div class="meta-group">
-          <span class="meta-mono">base</span>
-          <span>Budapest, Hungary</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">target</span>
-          <span>Full-Stack &amp; AI Engineering roles</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">connect</span>
-          <div class="social-links-row">
-            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
-            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
-            <a href="mailto:khemaniayush96@gmail.com" class="social-link">Email</a>
-          </div>
-        </div>
-
-        <button type="button" id="theme-toggle" class="theme-toggle-link">dark mode</button>
-      </div>
-    </aside>
+      <button type="button" id="theme-toggle" class="theme-toggle-link" hidden>light mode</button>
+    </div>
+  </header>
 
     <!-- MAIN CONTENT COLUMN -->
-    <main class="main-column">
-      
+    <main id="main" class="main-column" tabindex="-1">
+
       <!-- BIO -->
-      <section class="fade-rise">
+      <section class="fade-rise about-portrait">
+        <img src="assets/ayush_avatar_fixed.png" alt="Ayush Kumar Khemani" class="sidebar-avatar" width="140" height="140">
         <div class="section-route-header">
-          <h2>/about</h2>
+          <h1>/about</h1>
         </div>
         <p class="hero-sub" style="margin-bottom: 0.75rem;">
           Ayush Kumar Khemani is a software engineer based in Budapest focusing on full-stack web applications and machine learning services.
@@ -158,6 +133,31 @@
       </section>
 
       <!-- FOOTER -->
+      <aside class="profile-foot" aria-label="Portfolio information">
+      <p class="brand-sub">Full-Stack &amp; AI Engineer &bull; Co-founder, ELTE Data Science Club</p>
+      <div class="sidebar-meta">
+        <div class="meta-group">
+          <span class="meta-mono">base</span>
+          <span>Budapest, Hungary</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">target</span>
+          <span>Full-Stack &amp; AI Engineering roles</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">connect</span>
+          <div class="social-links-row">
+            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+            <a href="mailto:khemaniayush96@gmail.com" class="social-link">Email</a>
+          </div>
+        </div>
+
+
+      </div>
+      </aside>
       <footer class="site-footer">
         <span>&copy; <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
         <a href="index.html" class="text-link">home &rarr;</a>
@@ -167,6 +167,6 @@
 
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=studio-1"></script>
 </body>
 </html>

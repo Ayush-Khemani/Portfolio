@@ -5,27 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>404 — Page Not Found | Ayush Kumar Khemani</title>
   <meta name="description" content="The page you were looking for could not be found.">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/Portfolio/favicon.svg">
+  <link rel="stylesheet" href="/Portfolio/css/styles.css?v=studio-1">
+<script>
+    let portfolioTheme = 'dark';
+    try {
+      const preference = localStorage.getItem('portfolio-theme-v2');
+      if (preference === 'light' || preference === 'dark') portfolioTheme = preference;
+    } catch {}
+    document.documentElement.dataset.theme = portfolioTheme;
+  </script>
 </head>
-<body>
+<body class="page-404">
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <div class="site-container">
-    
-    <!-- STICKY SIDEBAR -->
-    <aside class="sidebar" aria-label="Main Sidebar">
-      <div>
-        <h1 class="brand-title"><a href="index.html">Ayush K. Khemani</a></h1>
-        <p class="brand-sub">Perception &amp; Systems Engineer</p>
-      </div>
 
+    <header class="masthead">
+    <div class="brand-title"><a href="/Portfolio/index.html">Ayush K. Khemani</a></div>
+    <div class="header-controls">
       <nav class="nav-list" aria-label="Primary Navigation">
-        <a href="index.html" class="nav-item">Home</a>
-        <a href="work.html" class="nav-item">Work</a>
-        <a href="about.html" class="nav-item">About</a>
-        <a href="notes.html" class="nav-item">Notes</a>
+        <a href="/Portfolio/index.html" class="nav-item">Home</a>
+        <a href="/Portfolio/work.html" class="nav-item">Work</a>
+        <a href="/Portfolio/about.html" class="nav-item">About</a>
+        <a href="/Portfolio/notes.html" class="nav-item">Notes</a>
+      <a href="/Portfolio/index.html#contact-route" class="section-link">Contact</a>
       </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle-link" hidden>light mode</button>
+    </div>
+  </header>
 
+    <!-- MAIN CONTENT -->
+    <main id="main" class="main-column" tabindex="-1">
+
+      <section class="fade-rise">
+        <div class="section-mono-header">
+          <h2>[ ERROR / 404 ]</h2>
+        </div>
+        <h1 class="hero-h1">Page Not Found</h1>
+        <p class="hero-lead">
+          The requested coordinate path does not exist on this server.
+        </p>
+        <p style="margin-top: 1.5rem;">
+          <a href="/Portfolio/index.html" class="text-link" style="font-family: var(--font-mono); font-size: 13px;">&larr; RETURN TO INDEX</a>
+        </p>
+      </section>
+
+      <!-- FOOTER -->
+      <aside class="profile-foot" aria-label="Portfolio information">
+      <p class="brand-sub">Perception &amp; Systems Engineer</p>
       <div class="sidebar-meta">
         <div class="meta-group">
           <span class="meta-mono">Base</span>
@@ -46,27 +74,9 @@
           </div>
         </div>
 
-        <button type="button" id="theme-toggle" class="theme-toggle-link">dark mode</button>
+
       </div>
-    </aside>
-
-    <!-- MAIN CONTENT -->
-    <main class="main-column">
-      
-      <section class="fade-rise">
-        <div class="section-mono-header">
-          <h2>[ ERROR / 404 ]</h2>
-        </div>
-        <h1 class="hero-h1">Page Not Found</h1>
-        <p class="hero-lead">
-          The requested coordinate path does not exist on this server.
-        </p>
-        <p style="margin-top: 1.5rem;">
-          <a href="index.html" class="text-link" style="font-family: var(--font-mono); font-size: 13px;">&larr; RETURN TO INDEX</a>
-        </p>
-      </section>
-
-      <!-- FOOTER -->
+      </aside>
       <footer class="site-footer">
         <span>&copy; <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
         <span>BUDAPEST / LISBON</span>
@@ -76,6 +86,6 @@
 
   </div>
 
-  <script src="js/main.js"></script>
+  <script src="/Portfolio/js/main.js?v=studio-1"></script>
 </body>
 </html>

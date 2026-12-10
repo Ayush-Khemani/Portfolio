@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ayush Kumar Khemani — Full-Stack & AI Engineer</title>
   <meta name="description" content="Full-stack software engineer building web applications and ML services.">
-  
+
   <meta property="og:title" content="Ayush Kumar Khemani — Full-Stack & AI Engineer">
   <meta property="og:description" content="Full-stack software engineer building web applications and ML services.">
   <meta property="og:type" content="website">
@@ -15,72 +15,70 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <!-- INLINE ANTI-FLICKER THEME INITIALIZER -->
-  <script>
-    (function() {
-      try {
-        var savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        } else {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-      } catch (e) {}
-    })();
+<script>
+    let portfolioTheme = 'dark';
+    try {
+      const preference = localStorage.getItem('portfolio-theme-v2');
+      if (preference === 'light' || preference === 'dark') portfolioTheme = preference;
+    } catch {}
+    document.documentElement.dataset.theme = portfolioTheme;
   </script>
 
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=studio-1">
 </head>
-<body>
+<body class="page-index">
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <div class="site-container">
-    
-    <!-- STICKY SIDEBAR -->
-    <aside class="sidebar" aria-label="Sidebar Navigation">
-      <div class="brand-block">
-        <img src="assets/ayush_avatar_fixed.png" alt="Ayush Kumar Khemani" class="sidebar-avatar" width="140" height="140">
-        <h1 class="brand-title"><a href="index.html">Ayush K. Khemani</a></h1>
-        <p class="brand-sub">Full-Stack &amp; AI Engineer &bull; Co-founder, ELTE Data Science Club</p>
-      </div>
 
+    <header class="masthead">
+    <div class="brand-title"><a href="index.html">Ayush K. Khemani</a></div>
+    <div class="header-controls">
       <nav class="nav-list" aria-label="Main Navigation">
         <a href="index.html" class="nav-item active">home</a>
         <a href="about.html" class="nav-item">about</a>
+      <a href="#experience-route" class="section-link">Work</a>
+        <a href="notes.html" class="nav-item">Notes</a>
+      <a href="#contact-route" class="section-link">Contact</a>
       </nav>
-
-      <div class="sidebar-meta">
-        <div class="meta-group">
-          <span class="meta-mono">base</span>
-          <span>Budapest, Hungary</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">target</span>
-          <span>Full-Stack &amp; AI Engineering roles</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">connect</span>
-          <div class="social-links-row">
-            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
-            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
-            <a href="mailto:khemaniayush96@gmail.com" class="social-link">Email</a>
-          </div>
-        </div>
-
-        <button type="button" id="theme-toggle" class="theme-toggle-link">dark mode</button>
-      </div>
-    </aside>
+      <button type="button" id="theme-toggle" class="theme-toggle-link" hidden>light mode</button>
+    </div>
+  </header>
 
     <!-- MAIN CONTENT COLUMN -->
-    <main class="main-column">
-      
+    <main id="main" class="main-column" tabindex="-1">
+
       <!-- HERO BLOCK -->
       <section class="fade-rise">
-        <div class="hero-block">
+        <div class="hero-block" id="start">
+          <div class="hero-portrait"><img src="assets/ayush_avatar_fixed.png" alt="Ayush Kumar Khemani" class="sidebar-avatar" width="140" height="140"></div>
+          <div class="hero-story">
+
+            <figure class="trace">
+              <svg class="trace-canvas" viewBox="0 12 880 178" role="img" aria-label="Continuous line drawing of Ayush Kumar" focusable="false">
+                <path id="trace-source" d="M 25 139 C 42 98 68 56 94 32 Q 104 25 105 45 L 118 139 L 105 139 L 96 87 L 47 104 C 86 98 113 86 144 87 Q 158 85 155 116 Q 157 136 178 113 L 194 83 C 189 123 180 153 169 161 Q 151 177 133 159 C 158 185 190 156 210 119 L 226 92 Q 232 85 232 93 L 220 119 Q 216 135 229 133 Q 250 128 267 92 L 260 121 Q 259 134 272 130 L 297 101 C 297 83 331 82 336 87 C 343 96 316 97 310 105 C 308 114 330 111 328 118 C 323 132 305 137 291 131 L 348 116 C 378 78 402 27 389 34 C 371 44 346 100 341 137 C 353 111 382 82 388 95 C 390 99 377 119 380 126 Q 387 137 413 120 L 448 101 C 458 78 472 44 487 27 Q 497 14 491 35 L 452 139 L 467 103 C 483 87 508 77 529 55 L 484 96 C 497 110 508 123 530 136 C 548 143 563 113 578 90 L 566 119 Q 562 134 575 133 C 587 132 601 111 611 92 L 605 116 Q 601 137 619 129 L 639 106 L 633 128 Q 650 94 663 95 C 671 97 659 119 656 123 C 673 97 689 85 694 95 C 699 100 685 123 690 128 Q 702 140 725 115 C 739 90 754 90 761 94 L 754 113 C 743 129 730 135 726 129 C 719 122 734 101 752 96 L 747 122 Q 748 135 762 128 L 786 102 L 777 126 Q 794 96 807 91 C 812 88 817 90 821 95 Q 832 101 856 83 C 822 115 801 134 749 144 C 658 160 546 143 472 146 C 329 156 210 170 37 151 Q 23 147 25 139 Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+                <path id="trace-render" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" hidden />
+              </svg>
+              <figcaption class="trace-details">
+                <div class="trace-controls" hidden>
+                  <label for="trace-detail">Fourier detail <output id="trace-value" for="trace-detail">N = 40</output></label>
+                  <input id="trace-detail" type="range" min="1" max="60" value="40" aria-label="Fourier detail">
+                  <button type="button" class="trace-replay">Replay</button>
+                </div>
+                <p class="trace-formula" aria-label="z of t equals the sum over k from negative N to N of c sub k times e to the power two pi i k t."><i>z</i>(<i>t</i>) = <span class="trace-sum"><sup>N</sup><span>∑</span><sub>k = −N</sub></span> <i>c</i><sub>k</sub> e<sup>2πikt</sup><span class="trace-caption">One continuous path</span></p>
+              </figcaption>
+            </figure>
+            <div class="hero-copy">
           <h1 class="hero-h1">Full-stack software engineer building <em>web applications</em> and ML services.</h1>
           <p class="hero-sub">
             Computer Science student at ELTE University and Software Engineer at InspectOS. Based in Budapest and Lisbon, open for software engineering and product roles.
           </p>
+          <div class="hero-actions">
+            <a class="quiet-primary" href="#experience-route">Explore my work</a>
+            <a class="quiet-link" href="#contact-route">Get in touch</a>
+          </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -91,7 +89,7 @@
         </div>
 
         <div class="timeline" role="list">
-          
+
           <!-- 01: InspectOS -->
           <div class="timeline-row" role="listitem">
             <span class="timeline-mono-date">2026 : PRESENT</span>
@@ -196,6 +194,31 @@
       </section>
 
       <!-- FOOTER -->
+      <aside class="profile-foot" aria-label="Portfolio information">
+      <p class="brand-sub">Full-Stack &amp; AI Engineer &bull; Co-founder, ELTE Data Science Club</p>
+      <div class="sidebar-meta">
+        <div class="meta-group">
+          <span class="meta-mono">base</span>
+          <span>Budapest, Hungary</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">target</span>
+          <span>Full-Stack &amp; AI Engineering roles</span>
+        </div>
+
+        <div class="meta-group">
+          <span class="meta-mono">connect</span>
+          <div class="social-links-row">
+            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+            <a href="mailto:khemaniayush96@gmail.com" class="social-link">Email</a>
+          </div>
+        </div>
+
+
+      </div>
+      </aside>
       <footer class="site-footer">
         <span>&copy; <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
         <span>BUDAPEST, HUNGARY</span>
@@ -205,6 +228,12 @@
 
   </div>
 
-  <script src="js/main.js"></script>
+  <nav class="section-rail" aria-label="Page sections">
+    <a class="is-current" href="#start">Start</a>
+    <a href="#experience-route">Work</a>
+    <a href="#currently-route">Currently</a>
+    <a href="#contact-route">Contact</a>
+  </nav>
+  <script src="js/main.js?v=studio-1"></script>
 </body>
 </html>
