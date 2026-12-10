@@ -1,20 +1,18 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayush Kumar Khemani — Full-Stack & AI Engineer</title>
-  <meta name="description" content="Full-stack software engineer building web applications and ML services.">
-
-  <meta property="og:title" content="Ayush Kumar Khemani — Full-Stack & AI Engineer">
-  <meta property="og:description" content="Full-stack software engineer building web applications and ML services.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ayush-khemani.github.io/">
-  <link rel="canonical" href="https://ayush-khemani.github.io/">
-
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
-  <!-- INLINE ANTI-FLICKER THEME INITIALIZER -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ayush Kumar Khemani — Full-Stack &amp; AI Engineer</title>
+<meta content="Full-stack software engineer building web applications and ML services." name="description"/>
+<meta content="Ayush Kumar Khemani — Full-Stack &amp; AI Engineer" property="og:title"/>
+<meta content="Full-stack software engineer building web applications and ML services." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://ayush-khemani.github.io/Portfolio/" property="og:url"/>
+<link href="https://ayush-khemani.github.io/Portfolio/" rel="canonical"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<!-- INLINE ANTI-FLICKER THEME INITIALIZER -->
 <script>
     let portfolioTheme = 'dark';
     try {
@@ -23,217 +21,402 @@
     } catch {}
     document.documentElement.dataset.theme = portfolioTheme;
   </script>
-
-  <link rel="stylesheet" href="css/styles.css?v=studio-1">
+<link href="css/styles.css?v=studio-2" rel="stylesheet"/>
 </head>
 <body class="page-index">
-  <a href="#main" class="skip-link">Skip to content</a>
-
-  <div class="site-container">
-
-    <header class="masthead">
-    <div class="brand-title"><a href="index.html">Ayush K. Khemani</a></div>
-    <div class="header-controls">
-      <nav class="nav-list" aria-label="Main Navigation">
-        <a href="index.html" class="nav-item active">home</a>
-        <a href="about.html" class="nav-item">about</a>
-      <a href="#experience-route" class="section-link">Work</a>
-        <a href="notes.html" class="nav-item">Notes</a>
-      <a href="#contact-route" class="section-link">Contact</a>
-      </nav>
-      <button type="button" id="theme-toggle" class="theme-toggle-link" hidden>light mode</button>
-    </div>
-  </header>
-
-    <!-- MAIN CONTENT COLUMN -->
-    <main id="main" class="main-column" tabindex="-1">
-
-      <!-- HERO BLOCK -->
-      <section class="fade-rise">
-        <div class="hero-block" id="start">
-          <div class="hero-portrait"><img src="assets/ayush_avatar_fixed.png" alt="Ayush Kumar Khemani" class="sidebar-avatar" width="140" height="140"></div>
-          <div class="hero-story">
-
-            <figure class="trace">
-              <svg class="trace-canvas" viewBox="0 12 880 178" role="img" aria-label="Continuous line drawing of Ayush Kumar" focusable="false">
-                <path id="trace-source" d="M 25 139 C 42 98 68 56 94 32 Q 104 25 105 45 L 118 139 L 105 139 L 96 87 L 47 104 C 86 98 113 86 144 87 Q 158 85 155 116 Q 157 136 178 113 L 194 83 C 189 123 180 153 169 161 Q 151 177 133 159 C 158 185 190 156 210 119 L 226 92 Q 232 85 232 93 L 220 119 Q 216 135 229 133 Q 250 128 267 92 L 260 121 Q 259 134 272 130 L 297 101 C 297 83 331 82 336 87 C 343 96 316 97 310 105 C 308 114 330 111 328 118 C 323 132 305 137 291 131 L 348 116 C 378 78 402 27 389 34 C 371 44 346 100 341 137 C 353 111 382 82 388 95 C 390 99 377 119 380 126 Q 387 137 413 120 L 448 101 C 458 78 472 44 487 27 Q 497 14 491 35 L 452 139 L 467 103 C 483 87 508 77 529 55 L 484 96 C 497 110 508 123 530 136 C 548 143 563 113 578 90 L 566 119 Q 562 134 575 133 C 587 132 601 111 611 92 L 605 116 Q 601 137 619 129 L 639 106 L 633 128 Q 650 94 663 95 C 671 97 659 119 656 123 C 673 97 689 85 694 95 C 699 100 685 123 690 128 Q 702 140 725 115 C 739 90 754 90 761 94 L 754 113 C 743 129 730 135 726 129 C 719 122 734 101 752 96 L 747 122 Q 748 135 762 128 L 786 102 L 777 126 Q 794 96 807 91 C 812 88 817 90 821 95 Q 832 101 856 83 C 822 115 801 134 749 144 C 658 160 546 143 472 146 C 329 156 210 170 37 151 Q 23 147 25 139 Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
-                <path id="trace-render" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" hidden />
-              </svg>
-              <figcaption class="trace-details">
-                <div class="trace-controls" hidden>
-                  <label for="trace-detail">Fourier detail <output id="trace-value" for="trace-detail">N = 40</output></label>
-                  <input id="trace-detail" type="range" min="1" max="60" value="40" aria-label="Fourier detail">
-                  <button type="button" class="trace-replay">Replay</button>
-                </div>
-                <p class="trace-formula" aria-label="z of t equals the sum over k from negative N to N of c sub k times e to the power two pi i k t."><i>z</i>(<i>t</i>) = <span class="trace-sum"><sup>N</sup><span>∑</span><sub>k = −N</sub></span> <i>c</i><sub>k</sub> e<sup>2πikt</sup><span class="trace-caption">One continuous path</span></p>
-              </figcaption>
-            </figure>
-            <div class="hero-copy">
-          <h1 class="hero-h1">Full-stack software engineer building <em>web applications</em> and ML services.</h1>
-          <p class="hero-sub">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-container">
+<header class="masthead">
+<div class="brand-title"><a href="#start">Ayush K. Khemani</a></div>
+<div class="header-controls">
+<nav aria-label="Main Navigation" class="nav-list"><a href="#work-route">Work</a><a href="#about-route">About</a><a href="#notes-route">Notes</a><a href="#contact-route">Contact</a></nav>
+<button class="motion-toggle" hidden="" type="button"><span class="motion-glyph" aria-hidden="true"><svg class="ui-icon glyph-pause" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.8v8.4m5-8.4v8.4"/></svg><svg class="ui-icon glyph-play" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3.5 7 4.5-7 4.5z"/></svg></span> <span>Pause motion</span></button><button class="theme-toggle-link" hidden="" id="theme-toggle" type="button">light mode</button>
+</div>
+</header>
+<!-- MAIN CONTENT COLUMN -->
+<main class="main-column" id="main" tabindex="-1">
+<!-- HERO BLOCK -->
+<section class="fade-rise" id="start">
+<div class="hero-block">
+<div class="hero-portrait"><a aria-label="About Ayush" class="portrait-link" href="#about-route"><img alt="Ayush Kumar Khemani" class="sidebar-avatar" height="140" src="assets/ayush_avatar_fixed.png" width="140"/></a></div>
+<div class="hero-story">
+<figure class="trace">
+<svg aria-label="Continuous line drawing of Ayush Kumar" class="trace-canvas" focusable="false" role="img" viewbox="0 12 880 178">
+<path d="M 25 139 C 42 98 68 56 94 32 Q 104 25 105 45 L 118 139 L 105 139 L 96 87 L 47 104 C 86 98 113 86 144 87 Q 158 85 155 116 Q 157 136 178 113 L 194 83 C 189 123 180 153 169 161 Q 151 177 133 159 C 158 185 190 156 210 119 L 226 92 Q 232 85 232 93 L 220 119 Q 216 135 229 133 Q 250 128 267 92 L 260 121 Q 259 134 272 130 L 297 101 C 297 83 331 82 336 87 C 343 96 316 97 310 105 C 308 114 330 111 328 118 C 323 132 305 137 291 131 L 348 116 C 378 78 402 27 389 34 C 371 44 346 100 341 137 C 353 111 382 82 388 95 C 390 99 377 119 380 126 Q 387 137 413 120 L 448 101 C 458 78 472 44 487 27 Q 497 14 491 35 L 452 139 L 467 103 C 483 87 508 77 529 55 L 484 96 C 497 110 508 123 530 136 C 548 143 563 113 578 90 L 566 119 Q 562 134 575 133 C 587 132 601 111 611 92 L 605 116 Q 601 137 619 129 L 639 106 L 633 128 Q 650 94 663 95 C 671 97 659 119 656 123 C 673 97 689 85 694 95 C 699 100 685 123 690 128 Q 702 140 725 115 C 739 90 754 90 761 94 L 754 113 C 743 129 730 135 726 129 C 719 122 734 101 752 96 L 747 122 Q 748 135 762 128 L 786 102 L 777 126 Q 794 96 807 91 C 812 88 817 90 821 95 Q 832 101 856 83 C 822 115 801 134 749 144 C 658 160 546 143 472 146 C 329 156 210 170 37 151 Q 23 147 25 139 Z" fill="none" id="trace-source" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
+<path fill="none" hidden="" id="trace-render" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
+</svg>
+<figcaption class="trace-details">
+<div class="trace-controls" hidden="">
+<label for="trace-detail">Fourier detail <output for="trace-detail" id="trace-value">N = 1</output></label>
+<input aria-label="Fourier detail" id="trace-detail" max="60" min="1" type="range" value="1"/>
+<span aria-live="off" class="trace-mode">Automatic</span><button class="trace-replay" type="button"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.3 7a5 5 0 1 1 .8 4.1M3 3.8v3.6h3.5"/></svg> Replay</button>
+</div>
+<p aria-label="z of t equals the sum over k from negative N to N of c sub k times e to the power two pi i k t." class="trace-formula"><span class="formula-prefix"><i>z</i><sub class="formula-order">1</sub>(<i>t</i>) =</span><span class="trace-sum"><sup>N</sup><span>∑</span><sub>k = −N</sub></span><span class="formula-term"><i>c</i><sub>k</sub>e<sup>2πikt</sup></span></p><p aria-hidden="true" class="trace-expansion">= <i>c</i><sub>0</sub> + ( <i>c</i><sub>1</sub> e<sup>2πit</sup> + <i>c</i><sub>−1</sub> e<sup>−2πit</sup> )</p>
+<p class="trace-foot"><i>z</i>(<i>t</i>) = <i>x</i>(<i>t</i>) + i<i>y</i>(<i>t</i>) <span>One continuous path</span></p>
+</figcaption>
+</figure>
+<div class="hero-copy">
+<h1 class="hero-h1">Full-stack software engineer building <em>web applications</em> and ML services.</h1>
+<p class="hero-sub">
             Computer Science student at ELTE University and Software Engineer at InspectOS. Based in Budapest and Lisbon, open for software engineering and product roles.
           </p>
-          <div class="hero-actions">
-            <a class="quiet-primary" href="#experience-route">Explore my work</a>
-            <a class="quiet-link" href="#contact-route">Get in touch</a>
-          </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section class="fade-rise" aria-labelledby="experience-route">
-        <div class="section-route-header">
-          <h2 id="experience-route">/experience</h2>
-        </div>
-
-        <div class="timeline" role="list">
-
-          <!-- 01: InspectOS -->
-          <div class="timeline-row" role="listitem">
-            <span class="timeline-mono-date">2026 : PRESENT</span>
-            <div class="timeline-cluster">
-              <h3 class="timeline-role">Software Engineer</h3>
-              <span class="timeline-org">InspectOS &bull; Lisbon, Portugal</span>
-              <p class="timeline-desc">
+<div class="hero-actions">
+<a class="quiet-primary" href="#work-route">Explore my work<svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a>
+<a class="quiet-link" href="#contact-route">Get in touch<svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- EXPERIENCE -->
+<section aria-labelledby="selected-work-title" class="studio-chapter work-chapter" id="work-route">
+<div class="section-route-header"><h2 id="selected-work-title">Selected work</h2><a class="quiet-link arrow-link" data-expand-work="" href="#all-work">All projects <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
+<div class="project-grid"><article class="project-card fade-rise">
+<a aria-label="View InspectOS Marketplace" class="project-media" data-detail="inspectos" href="#project-inspectos"><div class="flow-visual flow-preview" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>Next.js</strong><small>User interface</small></li><li><span class="flow-index">02</span><strong>Supabase MFA</strong><small>Sign-in verification</small></li><li><span class="flow-index">03</span><strong>Mandates</strong><small>Automated matching</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Marketplace</span><span>Authentication</span><span>Matching</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+</div></a>
+<p class="project-caption">Illustrative system walkthrough</p>
+<h3><a class="project-title" data-detail="inspectos" href="#project-inspectos">InspectOS Marketplace</a></h3>
+<p class="project-lead">An off-market Portuguese property marketplace with secure sign-in and automated mandate matching.</p>
+<div class="project-actions"><a aria-label="View project: InspectOS Marketplace" class="quiet-primary" data-detail="inspectos" href="#project-inspectos">View project <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a></div>
+</article><article class="project-card fade-rise">
+<a aria-label="View Emotion-Aware Chatbot" class="project-media" data-detail="emotion" href="#project-emotion"><img alt="Illustration of a multi-provider sentiment dashboard" decoding="async" height="768" loading="lazy" src="assets/emotion_dashboard.jpg" width="1376"/></a>
+<p class="project-caption">Project illustration</p>
+<h3><a class="project-title" data-detail="emotion" href="#project-emotion">Emotion-Aware Chatbot</a></h3>
+<p class="project-lead">A Streamlit research system comparing how different emotion signals influence chatbot responses.</p>
+<div class="project-actions"><a aria-label="View project: Emotion-Aware Chatbot" class="quiet-primary" data-detail="emotion" href="#project-emotion">View project <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a><a href="https://github.com/Ayush-Khemani/EMOTION-RESEARCH" rel="noopener noreferrer" target="_blank">Source code <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
+</article><article class="project-card fade-rise">
+<a aria-label="View Camera–LiDAR Calibration" class="project-media" data-detail="lidar" href="#project-lidar"><img alt="Illustration of a point cloud projected over a camera image" decoding="async" height="768" loading="lazy" src="assets/lidar_overlay.jpg" width="1376"/></a>
+<p class="project-caption">Project illustration</p>
+<h3><a class="project-title" data-detail="lidar" href="#project-lidar">Camera–LiDAR Calibration</a></h3>
+<p class="project-lead">Camera-side software for an automated calibration pipeline, estimating 3D coordinates from 2D images.</p>
+<div class="project-actions"><a aria-label="View project: Camera–LiDAR Calibration" class="quiet-primary" data-detail="lidar" href="#project-lidar">View project <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a></div>
+</article><article class="project-card fade-rise">
+<a aria-label="View AURA Valuation Engine" class="project-media" data-detail="aura" href="#project-aura"><div class="flow-visual flow-preview" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>Property details</strong><small>Input to the valuation service</small></li><li><span class="flow-index">02</span><strong>Stacked models</strong><small>Estimate property price</small></li><li><span class="flow-index">03</span><strong>FastAPI</strong><small>Valuation and seller guidance</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Application</span><span>Prediction</span><span>Response</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+</div></a>
+<p class="project-caption">Illustrative system walkthrough</p>
+<h3><a class="project-title" data-detail="aura" href="#project-aura">AURA Valuation Engine</a></h3>
+<p class="project-lead">A Python and FastAPI engine using stacked models for property valuation and seller guidance.</p>
+<div class="project-actions"><a aria-label="View project: AURA Valuation Engine" class="quiet-primary" data-detail="aura" href="#project-aura">View project <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a></div>
+</article></div>
+<details class="all-work" id="all-work"><summary>Explore all 5 projects <span>1 more to discover <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></span></summary>
+<div class="project-grid"><article class="project-card fade-rise">
+<a aria-label="View PropCheck.pt" class="project-media" data-detail="propcheck" href="#project-propcheck"><div class="flow-visual flow-preview" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>React</strong><small>Reusable building blocks</small></li><li><span class="flow-index">02</span><strong>Tailwind CSS</strong><small>Responsive interfaces</small></li><li><span class="flow-index">03</span><strong>Next.js</strong><small>Assembled pages</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Components</span><span>Layout</span><span>Application</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+</div></a>
+<p class="project-caption">Illustrative system walkthrough</p>
+<h3><a class="project-title" data-detail="propcheck" href="#project-propcheck">PropCheck.pt</a></h3>
+<p class="project-lead">Responsive frontend interfaces and reusable components built during my time at RE/MAX Wise.</p>
+<div class="project-actions"><a aria-label="View project: PropCheck.pt" class="quiet-primary" data-detail="propcheck" href="#project-propcheck">View project <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a></div>
+</article></div></details>
+</section><section aria-labelledby="about-title" class="studio-chapter about-chapter" id="about-route">
+<a aria-label="Back to the start" class="about-photo fade-rise" href="#start"><img alt="Ayush Kumar Khemani" height="400" loading="lazy" src="assets/ayush_avatar_fixed.png" width="400"/></a>
+<div class="about-copy fade-rise"><h2 id="about-title">About</h2><p class="hero-sub" style="margin-bottom: 0.75rem;">
+          Ayush Kumar Khemani is a software engineer based in Budapest focusing on full-stack web applications and machine learning services.
+        </p>
+<details class="chapter-fold"><summary>Background</summary><p class="hero-sub">
+          He works across application architecture, API development, and data pipelines. <em>"I focus on writing practical code that solves real problems."</em>
+</p></details>
+<details class="chapter-fold" id="skills-route"><summary>Skills and tools</summary><div class="skills-block">
+<div class="skills-group">
+<span class="skills-label">LANGUAGES &amp; FRAMEWORKS</span>
+<p class="skills-italic">
+              Python, TypeScript, JavaScript, Next.js, React, Node.js, Express, FastAPI, Streamlit, SQL, Tailwind CSS
+            </p>
+</div>
+<div class="skills-group">
+<span class="skills-label">AI &amp; DATA ENGINEERING</span>
+<p class="skills-italic">
+              Machine Learning, Stacked Ensemble Models, Computer Vision, OpenCV, Velodyne LiDAR 3D, Sensor Fusion, Pandas, NumPy, Matplotlib, Seaborn, Plotly
+            </p>
+</div>
+<div class="skills-group">
+<span class="skills-label">SYSTEMS &amp; ARCHITECTURE</span>
+<p class="skills-italic">
+              Supabase MFA, Role-Based Auth, HubSpot CRM Architecture, OpenAI APIs, Hugging Face, IBM Watson, REST API Design, Docker, AWS
+            </p>
+</div>
+</div></details>
+</div>
+</section><section aria-labelledby="experience-route-title" class="studio-chapter split-chapter" id="experience-route">
+<div class="section-route-header">
+<h2 id="experience-route-title">Experience</h2>
+</div>
+<div class="timeline" role="list">
+<!-- 01: InspectOS -->
+<div class="timeline-row fade-rise" role="listitem">
+<span class="timeline-mono-date">2026 : PRESENT</span>
+<div class="timeline-cluster">
+<a aria-label="View entry: Software Engineer, InspectOS • Lisbon, Portugal" class="entry-open" data-detail="entry-1" href="#project-entry-1"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg><h3 class="timeline-role">Software Engineer</h3></a>
+<span class="timeline-org">InspectOS • Lisbon, Portugal</span>
+<p class="timeline-desc">
                 Sole developer of an off-market Portuguese property marketplace using Next.js, Express, Supabase MFA, and automated mandate matching. Built <strong>AURA</strong>, a Python and FastAPI valuation engine powered by stacked ML ensembles to predict fair property prices and generate seller guidance.
               </p>
-              <div class="tech-mono-inline">
-                <span>NEXT.JS</span> <span>EXPRESS</span> <span>SUPABASE</span> <span>FASTAPI</span> <span>PYTHON</span> <span>ENSEMBLE ML</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- 02: ELTE Data Science Club -->
-          <div class="timeline-row" role="listitem">
-            <span class="timeline-mono-date">2025 : PRESENT</span>
-            <div class="timeline-cluster">
-              <h3 class="timeline-role">Co-Founder</h3>
-              <span class="timeline-org">ELTE Data Science Club &bull; Budapest, Hungary</span>
-              <p class="timeline-desc">
+<div class="tech-mono-inline">
+<span>NEXT.JS</span> <span>EXPRESS</span> <span>SUPABASE</span> <span>FASTAPI</span> <span>PYTHON</span> <span>ENSEMBLE ML</span>
+</div>
+</div>
+</div>
+<!-- 02: ELTE Data Science Club -->
+<div class="timeline-row fade-rise" role="listitem">
+<span class="timeline-mono-date">2025 : PRESENT</span>
+<div class="timeline-cluster">
+<a aria-label="View entry: Co-Founder, ELTE Data Science Club • Budapest, Hungary" class="entry-open" data-detail="entry-2" href="#project-entry-2"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg><h3 class="timeline-role">Co-Founder</h3></a>
+<span class="timeline-org">ELTE Data Science Club • Budapest, Hungary</span>
+<p class="timeline-desc">
                 Founded a student data science community at ELTE. Designed workshops, coordinated team projects, and hosted industry speaker sessions.
               </p>
-              <div class="tech-mono-inline">
-                <span>DATA SCIENCE</span> <span>WORKSHOPS</span> <span>COMMUNITY</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- 03: REMAX WISE -->
-          <div class="timeline-row" role="listitem">
-            <span class="timeline-mono-date">2025 : 2026</span>
-            <div class="timeline-cluster">
-              <h3 class="timeline-role">Software Engineer</h3>
-              <span class="timeline-org">REMAX WISE &bull; Lisbon, Portugal</span>
-              <p class="timeline-desc">
+<div class="tech-mono-inline">
+<span>DATA SCIENCE</span> <span>WORKSHOPS</span> <span>COMMUNITY</span>
+</div>
+</div>
+</div>
+<!-- 03: REMAX WISE -->
+<div class="timeline-row fade-rise" role="listitem">
+<span class="timeline-mono-date">2025 : 2026</span>
+<div class="timeline-cluster">
+<a aria-label="View entry: Software Engineer, REMAX WISE • Lisbon, Portugal" class="entry-open" data-detail="entry-3" href="#project-entry-3"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg><h3 class="timeline-role">Software Engineer</h3></a>
+<span class="timeline-org">REMAX WISE • Lisbon, Portugal</span>
+<p class="timeline-desc">
                 Built responsive frontend interfaces and reusable component systems for <strong>PropCheck.pt</strong> using Next.js and Tailwind CSS. Implemented the company's <strong>HubSpot CRM</strong> architecture to manage deal pipelines, investor outreach, and support workflows.
               </p>
-              <div class="tech-mono-inline">
-                <span>NEXT.JS</span> <span>TAILWIND CSS</span> <span>REACT</span> <span>HUBSPOT CRM</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- 04: Computer Vision Research Intern -->
-          <div class="timeline-row" role="listitem">
-            <span class="timeline-mono-date">2025 (JUL–DEC)</span>
-            <div class="timeline-cluster">
-              <h3 class="timeline-role">Computer Vision Research Intern</h3>
-              <span class="timeline-org">Eötvös Loránd University, Faculty of Informatics &bull; Budapest, Hungary</span>
-              <p class="timeline-desc">
+<div class="tech-mono-inline">
+<span>NEXT.JS</span> <span>TAILWIND CSS</span> <span>REACT</span> <span>HUBSPOT CRM</span>
+</div>
+</div>
+</div>
+<!-- 04: Computer Vision Research Intern -->
+<div class="timeline-row fade-rise" role="listitem">
+<span class="timeline-mono-date">2025 (JUL–DEC)</span>
+<div class="timeline-cluster">
+<a aria-label="View entry: Computer Vision Research Intern, Eötvös Loránd University, Faculty of Informatics • Budapest, Hungary" class="entry-open" data-detail="entry-4" href="#project-entry-4"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg><h3 class="timeline-role">Computer Vision Research Intern</h3></a>
+<span class="timeline-org">Eötvös Loránd University, Faculty of Informatics • Budapest, Hungary</span>
+<p class="timeline-desc">
                 Engineered camera subsystem software for an automated LiDAR-camera calibration pipeline in Python. Recovered 3D spatial coordinates from 2D images with a geometric solver and built temporal alignment algorithms, bringing depth error down from 10m to sub-meter accuracy.
               </p>
-              <div class="tech-mono-inline">
-                <span>PYTHON</span> <span>OPENCV</span> <span>VELODYNE LIDAR</span> <span>3D GEOMETRY</span> <span>SENSOR FUSION</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- 05: Artificial Intelligence Research Intern -->
-          <div class="timeline-row" role="listitem">
-            <span class="timeline-mono-date">2025 (JAN–JUN)</span>
-            <div class="timeline-cluster">
-              <h3 class="timeline-role">Artificial Intelligence Research Intern</h3>
-              <span class="timeline-org">Eötvös Loránd University, Faculty of Informatics &bull; Budapest, Hungary</span>
-              <p class="timeline-desc">
+<div class="tech-mono-inline">
+<span>PYTHON</span> <span>OPENCV</span> <span>VELODYNE LIDAR</span> <span>3D GEOMETRY</span> <span>SENSOR FUSION</span>
+</div>
+</div>
+</div>
+<!-- 05: Artificial Intelligence Research Intern -->
+<div class="timeline-row fade-rise" role="listitem">
+<span class="timeline-mono-date">2025 (JAN–JUN)</span>
+<div class="timeline-cluster">
+<a aria-label="View entry: Artificial Intelligence Research Intern, Eötvös Loránd University, Faculty of Informatics • Budapest, Hungary" class="entry-open" data-detail="entry-5" href="#project-entry-5"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg><h3 class="timeline-role">Artificial Intelligence Research Intern</h3></a>
+<span class="timeline-org">Eötvös Loránd University, Faculty of Informatics • Budapest, Hungary</span>
+<p class="timeline-desc">
                 Researched multi-model emotion detection in conversational systems under Prof. Laszlo Gulyas. Built a Streamlit system querying OpenAI, Hugging Face (60%), and IBM Watson (40%) in parallel with response caching, A/B model evaluations, Plotly analytics, and CSV data exports.
               </p>
-              <div class="tech-mono-inline">
-                <span>PYTHON</span> <span>STREAMLIT</span> <span>OPENAI</span> <span>HUGGINGFACE</span> <span>IBM WATSON</span> <span>PLOTLY</span>
-              </div>
-            </div>
-          </div>
+<div class="tech-mono-inline">
+<span>PYTHON</span> <span>STREAMLIT</span> <span>OPENAI</span> <span>HUGGINGFACE</span> <span>IBM WATSON</span> <span>PLOTLY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CURRENTLY -->
+<section aria-labelledby="edu-home-title" class="studio-chapter split-chapter" id="edu-route">
+<div class="section-route-header">
+<h2 id="edu-home-title">Education</h2>
+</div>
+<div class="timeline">
+<div class="timeline-row fade-rise">
+<span class="timeline-mono-date">2023 : 2026</span>
+<div class="timeline-cluster">
+<a aria-label="View entry: B.S. in Computer Science, Eötvös Loránd University (ELTE) • Budapest, Hungary" class="entry-open" data-detail="entry-6" href="#project-entry-6"><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg><h3 class="timeline-role">B.S. in Computer Science</h3></a>
+<span class="timeline-org">Eötvös Loránd University (ELTE) • Budapest, Hungary</span>
+</div>
+</div>
+</div>
+</section><section aria-labelledby="cert-home-title" class="studio-chapter split-chapter" id="cert-route">
+<div class="section-route-header">
+<h2 id="cert-home-title">Credentials</h2>
+</div>
+<div class="skills-block">
+<div class="skills-group">
+<span class="skills-label">CERTIFICATIONS</span>
+<p class="skills-italic">
+              edX Verified Certificate for Python Basics for Data Science • Getting Started with Docker • Data Analysis with Python • AWS Cloud Practitioner Essentials
+            </p>
+</div>
+<div class="skills-group">
+<span class="skills-label">LANGUAGES</span>
+<p class="skills-italic">
+              English (Professional Working) • Sindhi (Native or Bilingual)
+            </p>
+</div>
+</div>
+</section><section aria-labelledby="currently-route-title" class="studio-chapter split-chapter" id="currently-route">
+<div class="section-route-header">
+<h2 id="currently-route-title">Currently</h2>
+</div>
 
-        </div>
-      </section>
-
-      <!-- CURRENTLY -->
-      <section class="fade-rise" aria-labelledby="currently-route">
-        <div class="section-route-header">
-          <h2 id="currently-route">/currently</h2>
-        </div>
-        <p class="hero-sub">
+<div class="chapter-content"><p class="hero-sub">
           Engineering the InspectOS marketplace platform and AURA valuation engine while leading workshops at ELTE Data Science Club. Open for software engineering and product roles.
-        </p>
-      </section>
+        </p></div></section>
+<!-- CONTACT -->
+<section aria-labelledby="notes-home-title" class="studio-chapter split-chapter" id="notes-route">
+<div class="section-route-header"><h2 id="notes-home-title">Notes</h2></div>
+<div class="chapter-content"><p class="hero-lead">
+          Engineering observations on autonomous sensor calibration, geometric perspective solvers, and API orchestration systems.
+        </p><div class="notes-index"><a href="notes.html#post-01-title"><span>Extrinsic LiDAR-Camera Calibration: Solving Geometric Target Mismatches<small>JAN 15, 2026 • 6 MIN READ</small></span><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="notes.html#post-02-title"><span>Multi-Service API Orchestration for Real-Time Sentiment Evaluation<small>NOV 20, 2025 • 8 MIN READ</small></span><svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div></div></section><section aria-labelledby="contact-route-title" class="studio-chapter contact-chapter" id="contact-route">
+<div class="section-route-header">
+<h2 id="contact-route-title">Contact</h2>
+</div>
 
-      <!-- CONTACT -->
-      <section class="fade-rise" aria-labelledby="contact-route">
-        <div class="section-route-header">
-          <h2 id="contact-route">/contact</h2>
-        </div>
-        <p class="hero-sub" style="margin-bottom: 0.5rem;">
+
+<div class="chapter-content"><p class="hero-sub" style="margin-bottom: 0.5rem;">
           Open to full-stack and AI engineering opportunities.
-        </p>
-        <div style="display: flex; flex-direction: column; gap: 0.25rem;">
-          <a href="mailto:khemaniayush96@gmail.com" class="social-link" style="font-size: 1.05rem; font-weight: 500;">
-            khemaniayush96@gmail.com &rarr;
+        </p><div style="display: flex; flex-direction: column; gap: 0.25rem;">
+<a class="social-link" href="mailto:khemaniayush96@gmail.com" style="font-size: 1.05rem; font-weight: 500;">
+            khemaniayush96@gmail.com →
           </a>
-        </div>
-      </section>
-
-      <!-- FOOTER -->
-      <aside class="profile-foot" aria-label="Portfolio information">
-      <p class="brand-sub">Full-Stack &amp; AI Engineer &bull; Co-founder, ELTE Data Science Club</p>
-      <div class="sidebar-meta">
-        <div class="meta-group">
-          <span class="meta-mono">base</span>
-          <span>Budapest, Hungary</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">target</span>
-          <span>Full-Stack &amp; AI Engineering roles</span>
-        </div>
-
-        <div class="meta-group">
-          <span class="meta-mono">connect</span>
-          <div class="social-links-row">
-            <a href="https://github.com/Ayush-Khemani" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
-            <a href="https://www.linkedin.com/in/ayushkumar5" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
-            <a href="mailto:khemaniayush96@gmail.com" class="social-link">Email</a>
-          </div>
-        </div>
-
-
-      </div>
-      </aside>
-      <footer class="site-footer">
-        <span>&copy; <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
-        <span>BUDAPEST, HUNGARY</span>
-      </footer>
-
-    </main>
-
-  </div>
-
-  <nav class="section-rail" aria-label="Page sections">
-    <a class="is-current" href="#start">Start</a>
-    <a href="#experience-route">Work</a>
-    <a href="#currently-route">Currently</a>
-    <a href="#contact-route">Contact</a>
-  </nav>
-  <script src="js/main.js?v=studio-1"></script>
+</div></div></section>
+<!-- FOOTER -->
+<aside aria-label="Portfolio information" class="profile-foot">
+<p class="brand-sub">Full-Stack &amp; AI Engineer • Co-founder, ELTE Data Science Club</p>
+<div class="sidebar-meta">
+<div class="meta-group">
+<span class="meta-mono">base</span>
+<span>Budapest, Hungary</span>
+</div>
+<div class="meta-group">
+<span class="meta-mono">target</span>
+<span>Full-Stack &amp; AI Engineering roles</span>
+</div>
+<div class="meta-group">
+<span class="meta-mono">connect</span>
+<div class="social-links-row">
+<a class="social-link" href="https://github.com/Ayush-Khemani" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="social-link" href="https://www.linkedin.com/in/ayushkumar5" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="social-link" href="mailto:khemaniayush96@gmail.com">Email</a>
+</div>
+</div>
+</div>
+</aside>
+<footer class="site-footer">
+<span>© <span id="current-year">2026</span> AYUSH KUMAR KHEMANI</span>
+<span>BUDAPEST, HUNGARY</span>
+</footer>
+<section class="detail-fallback" data-story="inspectos" id="project-inspectos"><div class="story-exhibit"><div class="flow-visual flow-manual" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>Next.js</strong><small>User interface</small></li><li><span class="flow-index">02</span><strong>Supabase MFA</strong><small>Sign-in verification</small></li><li><span class="flow-index">03</span><strong>Mandates</strong><small>Automated matching</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Marketplace</span><span>Authentication</span><span>Matching</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+<div class="flow-controls" hidden=""><button aria-label="Play walkthrough" data-flow-toggle="" type="button">▷</button><button aria-label="Next stage" data-flow-next="" type="button">→</button><button aria-label="Restart walkthrough" data-flow-reset="" type="button">↺</button></div><p class="flow-disclaimer">Illustrative walkthrough. No live system is connected.</p>
+</div></div><div class="story-copy">
+<h2>InspectOS Marketplace</h2><p class="story-lead">Sole developer of an off-market Portuguese property marketplace using Next.js, Express, Supabase MFA, and automated mandate matching.</p>
+<div class="story-tags"><span>Next.js</span><span>Express</span><span>Supabase</span></div>
+<div class="story-section"><h3>Project details</h3><p class="timeline-desc">
+                Sole developer of an off-market Portuguese property marketplace using Next.js, Express, Supabase MFA, and automated mandate matching. Built <strong>AURA</strong>, a Python and FastAPI valuation engine powered by stacked ML ensembles to predict fair property prices and generate seller guidance.
+              </p></div>
+<a class="fallback-return" href="#work-route">Back to selected work</a></div></section><section class="detail-fallback" data-story="emotion" id="project-emotion"><div class="story-exhibit" data-exhibit="">
+<div aria-label="Project views" class="exhibit-tabs" hidden=""><button data-view="preview" type="button">Illustration</button><button data-view="architecture" type="button">Architecture</button></div>
+<figure data-view-panel="preview"><img alt="Illustration of a multi-provider sentiment dashboard" decoding="async" height="768" loading="lazy" src="assets/emotion_dashboard.jpg" width="1376"/><figcaption>Illustrative preview, not a live product screen.</figcaption></figure>
+<div data-view-panel="architecture"><div class="flow-visual flow-manual" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>User text</strong><small>Same text across trials</small></li><li><span class="flow-index">02</span><strong>Hugging Face + Watson</strong><small>Optional model signals</small></li><li><span class="flow-index">03</span><strong>GPT</strong><small>Top emotion, full scores, or none</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Scripted message</span><span>Emotion detection</span><span>Compare replies</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+<div class="flow-controls" hidden=""><button aria-label="Play walkthrough" data-flow-toggle="" type="button">▷</button><button aria-label="Next stage" data-flow-next="" type="button">→</button><button aria-label="Restart walkthrough" data-flow-reset="" type="button">↺</button></div><p class="flow-disclaimer">Illustrative walkthrough. No live system is connected.</p>
+</div></div>
+</div><div class="story-copy">
+<h2>Emotion-Aware Chatbot</h2><p class="story-lead">A Streamlit research system comparing how different emotion signals influence chatbot responses.</p>
+<div class="story-tags"><span>Python</span><span>Streamlit</span><span>OpenAI</span><span>Hugging Face</span><span>IBM Watson</span><span>Plotly</span></div>
+<div class="story-section"><h3>Project details</h3><p class="timeline-desc">
+                Researched multi-model emotion detection in conversational systems under Prof. Laszlo Gulyas. Built a Streamlit system querying OpenAI, Hugging Face (60%), and IBM Watson (40%) in parallel with response caching, A/B model evaluations, Plotly analytics, and CSV data exports.
+              </p></div>
+<nav aria-label="Project resources" class="story-links"><a href="https://github.com/Ayush-Khemani/EMOTION-RESEARCH" rel="noopener noreferrer" target="_blank">Source code <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="notes.html#post-02-title">Read technical note <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a></nav>
+<a class="fallback-return" href="#work-route">Back to selected work</a></div></section><section class="detail-fallback" data-story="lidar" id="project-lidar"><div class="story-exhibit" data-exhibit="">
+<div aria-label="Project views" class="exhibit-tabs" hidden=""><button data-view="preview" type="button">Illustration</button><button data-view="architecture" type="button">Architecture</button></div>
+<figure data-view-panel="preview"><img alt="Illustration of a point cloud projected over a camera image" decoding="async" height="768" loading="lazy" src="assets/lidar_overlay.jpg" width="1376"/><figcaption>Illustrative preview, not a live product screen.</figcaption></figure>
+<div data-view-panel="architecture"><div class="flow-visual flow-manual" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>RGB image</strong><small>Find the calibration target</small></li><li><span class="flow-index">02</span><strong>2D → 3D</strong><small>Estimate target position</small></li><li><span class="flow-index">03</span><strong>Camera + LiDAR</strong><small>Compare corresponding observations</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Camera</span><span>Geometry</span><span>Alignment</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+<div class="flow-controls" hidden=""><button aria-label="Play walkthrough" data-flow-toggle="" type="button">▷</button><button aria-label="Next stage" data-flow-next="" type="button">→</button><button aria-label="Restart walkthrough" data-flow-reset="" type="button">↺</button></div><p class="flow-disclaimer">Illustrative walkthrough. No live system is connected.</p>
+</div></div>
+</div><div class="story-copy">
+<h2>Camera–LiDAR Calibration</h2><p class="story-lead">Camera-side software for an automated calibration pipeline, estimating 3D coordinates from 2D images.</p>
+<div class="story-tags"><span>Python</span><span>OpenCV</span><span>Velodyne LiDAR</span><span>3D Geometry</span><span>Sensor Fusion</span></div>
+<div class="story-section"><h3>Project details</h3><p class="timeline-desc">
+                Engineered camera subsystem software for an automated LiDAR-camera calibration pipeline in Python. Recovered 3D spatial coordinates from 2D images with a geometric solver and built temporal alignment algorithms, bringing depth error down from 10m to sub-meter accuracy.
+              </p></div>
+<nav aria-label="Project resources" class="story-links"><a href="notes.html#post-01-title">Read technical note <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></a></nav>
+<a class="fallback-return" href="#work-route">Back to selected work</a></div></section><section class="detail-fallback" data-story="aura" id="project-aura"><div class="story-exhibit"><div class="flow-visual flow-manual" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>Property details</strong><small>Input to the valuation service</small></li><li><span class="flow-index">02</span><strong>Stacked models</strong><small>Estimate property price</small></li><li><span class="flow-index">03</span><strong>FastAPI</strong><small>Valuation and seller guidance</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Application</span><span>Prediction</span><span>Response</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+<div class="flow-controls" hidden=""><button aria-label="Play walkthrough" data-flow-toggle="" type="button">▷</button><button aria-label="Next stage" data-flow-next="" type="button">→</button><button aria-label="Restart walkthrough" data-flow-reset="" type="button">↺</button></div><p class="flow-disclaimer">Illustrative walkthrough. No live system is connected.</p>
+</div></div><div class="story-copy">
+<h2>AURA Valuation Engine</h2><p class="story-lead">A Python and FastAPI engine using stacked models for property valuation and seller guidance.</p>
+<div class="story-tags"><span>Python</span><span>FastAPI</span><span>Ensemble ML</span></div>
+<div class="story-section"><h3>Project details</h3><p class="timeline-desc">
+                Sole developer of an off-market Portuguese property marketplace using Next.js, Express, Supabase MFA, and automated mandate matching. Built <strong>AURA</strong>, a Python and FastAPI valuation engine powered by stacked ML ensembles to predict fair property prices and generate seller guidance.
+              </p></div>
+<a class="fallback-return" href="#work-route">Back to selected work</a></div></section><section class="detail-fallback" data-story="propcheck" id="project-propcheck"><div class="story-exhibit"><div class="flow-visual flow-manual" data-flow="" data-step="0">
+<ol aria-label="System stages" class="flow-steps"><li><span class="flow-index">01</span><strong>React</strong><small>Reusable building blocks</small></li><li><span class="flow-index">02</span><strong>Tailwind CSS</strong><small>Responsive interfaces</small></li><li><span class="flow-index">03</span><strong>Next.js</strong><small>Assembled pages</small></li></ol>
+<div class="flow-footer"><span class="flow-captions"><span>Components</span><span>Layout</span><span>Application</span></span><span aria-hidden="true" class="flow-count"><span>1</span> / 3</span></div>
+<div class="flow-controls" hidden=""><button aria-label="Play walkthrough" data-flow-toggle="" type="button">▷</button><button aria-label="Next stage" data-flow-next="" type="button">→</button><button aria-label="Restart walkthrough" data-flow-reset="" type="button">↺</button></div><p class="flow-disclaimer">Illustrative walkthrough. No live system is connected.</p>
+</div></div><div class="story-copy">
+<h2>PropCheck.pt</h2><p class="story-lead">Responsive frontend interfaces and reusable components built during my time at RE/MAX Wise.</p>
+<div class="story-tags"><span>Next.js</span><span>Tailwind CSS</span><span>React</span></div>
+<div class="story-section"><h3>Project details</h3><p class="timeline-desc">
+                Built responsive frontend interfaces and reusable component systems for <strong>PropCheck.pt</strong> using Next.js and Tailwind CSS. Implemented the company's <strong>HubSpot CRM</strong> architecture to manage deal pipelines, investor outreach, and support workflows.
+              </p></div>
+<a class="fallback-return" href="#work-route">Back to selected work</a></div></section><section class="detail-fallback" data-story="entry-1" id="project-entry-1"><div class="story-copy story-entry">
+<span aria-hidden="true" class="story-entry-mark">InspectOS</span>
+<h2>Software Engineer</h2><p class="story-lead">InspectOS • Lisbon, Portugal</p>
+<p class="timeline-mono-date">2026 : PRESENT</p>
+<p class="timeline-desc">
+                Sole developer of an off-market Portuguese property marketplace using Next.js, Express, Supabase MFA, and automated mandate matching. Built <strong>AURA</strong>, a Python and FastAPI valuation engine powered by stacked ML ensembles to predict fair property prices and generate seller guidance.
+              </p><div class="tech-mono-inline">
+<span>NEXT.JS</span> <span>EXPRESS</span> <span>SUPABASE</span> <span>FASTAPI</span> <span>PYTHON</span> <span>ENSEMBLE ML</span>
+</div>
+<a class="fallback-return" href="#experience-route">Back to the portfolio</a></div></section><section class="detail-fallback" data-story="entry-2" id="project-entry-2"><div class="story-copy story-entry">
+<span aria-hidden="true" class="story-entry-mark">ELTE Data Science Club</span>
+<h2>Co-Founder</h2><p class="story-lead">ELTE Data Science Club • Budapest, Hungary</p>
+<p class="timeline-mono-date">2025 : PRESENT</p>
+<p class="timeline-desc">
+                Founded a student data science community at ELTE. Designed workshops, coordinated team projects, and hosted industry speaker sessions.
+              </p><div class="tech-mono-inline">
+<span>DATA SCIENCE</span> <span>WORKSHOPS</span> <span>COMMUNITY</span>
+</div>
+<a class="fallback-return" href="#experience-route">Back to the portfolio</a></div></section><section class="detail-fallback" data-story="entry-3" id="project-entry-3"><div class="story-copy story-entry">
+<span aria-hidden="true" class="story-entry-mark">REMAX WISE</span>
+<h2>Software Engineer</h2><p class="story-lead">REMAX WISE • Lisbon, Portugal</p>
+<p class="timeline-mono-date">2025 : 2026</p>
+<p class="timeline-desc">
+                Built responsive frontend interfaces and reusable component systems for <strong>PropCheck.pt</strong> using Next.js and Tailwind CSS. Implemented the company's <strong>HubSpot CRM</strong> architecture to manage deal pipelines, investor outreach, and support workflows.
+              </p><div class="tech-mono-inline">
+<span>NEXT.JS</span> <span>TAILWIND CSS</span> <span>REACT</span> <span>HUBSPOT CRM</span>
+</div>
+<a class="fallback-return" href="#experience-route">Back to the portfolio</a></div></section><section class="detail-fallback" data-story="entry-4" id="project-entry-4"><div class="story-copy story-entry">
+<span aria-hidden="true" class="story-entry-mark">Eötvös Loránd University, Faculty of Infor</span>
+<h2>Computer Vision Research Intern</h2><p class="story-lead">Eötvös Loránd University, Faculty of Informatics • Budapest, Hungary</p>
+<p class="timeline-mono-date">2025 (JUL–DEC)</p>
+<p class="timeline-desc">
+                Engineered camera subsystem software for an automated LiDAR-camera calibration pipeline in Python. Recovered 3D spatial coordinates from 2D images with a geometric solver and built temporal alignment algorithms, bringing depth error down from 10m to sub-meter accuracy.
+              </p><div class="tech-mono-inline">
+<span>PYTHON</span> <span>OPENCV</span> <span>VELODYNE LIDAR</span> <span>3D GEOMETRY</span> <span>SENSOR FUSION</span>
+</div>
+<a class="fallback-return" href="#experience-route">Back to the portfolio</a></div></section><section class="detail-fallback" data-story="entry-5" id="project-entry-5"><div class="story-copy story-entry">
+<span aria-hidden="true" class="story-entry-mark">Eötvös Loránd University, Faculty of Infor</span>
+<h2>Artificial Intelligence Research Intern</h2><p class="story-lead">Eötvös Loránd University, Faculty of Informatics • Budapest, Hungary</p>
+<p class="timeline-mono-date">2025 (JAN–JUN)</p>
+<p class="timeline-desc">
+                Researched multi-model emotion detection in conversational systems under Prof. Laszlo Gulyas. Built a Streamlit system querying OpenAI, Hugging Face (60%), and IBM Watson (40%) in parallel with response caching, A/B model evaluations, Plotly analytics, and CSV data exports.
+              </p><div class="tech-mono-inline">
+<span>PYTHON</span> <span>STREAMLIT</span> <span>OPENAI</span> <span>HUGGINGFACE</span> <span>IBM WATSON</span> <span>PLOTLY</span>
+</div>
+<a class="fallback-return" href="#experience-route">Back to the portfolio</a></div></section><section class="detail-fallback" data-story="entry-6" id="project-entry-6"><div class="story-copy story-entry">
+<span aria-hidden="true" class="story-entry-mark">Eötvös Loránd University (ELTE)</span>
+<h2>B.S. in Computer Science</h2><p class="story-lead">Eötvös Loránd University (ELTE) • Budapest, Hungary</p>
+<p class="timeline-mono-date">2023 : 2026</p>
+<a class="fallback-return" href="#edu-route">Back to the portfolio</a></div></section></main>
+</div>
+<a aria-label="About Ayush" class="floating-portrait" href="#about-route"><img alt="" height="68" src="assets/ayush_avatar_fixed.png" width="68"/></a>
+<dialog aria-label="Portfolio detail" class="story-drawer"><div class="drawer-layout"><header class="drawer-bar"><button data-close-story="" type="button">Back to the portfolio</button><button autofocus="" class="drawer-close" data-close-story="" type="button">Close <svg class="ui-icon " viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 8 8m0-8-8 8"/></svg></button></header><div class="drawer-body"></div></div></dialog><nav aria-label="Page sections" class="section-rail"><span aria-hidden="true" class="rail-meter"></span>
+<a href="#start">Start</a><a href="#work-route">Work</a><a href="#about-route">About</a><a href="#experience-route">Experience</a><a href="#edu-route">Education</a><a href="#cert-route">Credentials</a><a href="#currently-route">Currently</a><a href="#notes-route">Notes</a><a href="#contact-route">Contact</a></nav>
+<script src="js/main.js?v=studio-2"></script>
 </body>
 </html>
