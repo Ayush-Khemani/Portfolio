@@ -209,7 +209,7 @@
       if (deepLink) {
         const source = document.getElementById(oldHash.slice(1));
         if (source) source.hidden = false;
-        history.replaceState(null,'', (source?.dataset.story || '').startsWith('entry-') ? '#experience-route' : '#work-route');
+        history.replaceState(null,'', '#' + (source?.dataset.returnTo || 'work-route'));
         document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
       }
       opener?.focus({preventScroll:true});
